@@ -20,7 +20,7 @@ const projects = [
     name: "KAS Aesthetic Clinic — Backend API",
     desc: "Clinic management backend in Go using Gin and GORM. Handles authentication, users, and patients, with role-based access built on granular roles and permissions for admins, doctors, and nurses. Schema managed through versioned PostgreSQL migrations.",
     stack: ["Go", "Gin", "GORM", "PostgreSQL", "RBAC"],
-    link: "https://github.com/Muhless/kas_aesthetic_clinic-golang",
+    link: "https://github.com/Muhless/kas_clinic.go",
   },
   {
     method: "GET",
